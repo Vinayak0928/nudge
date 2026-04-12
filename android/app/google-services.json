@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "184960963498",
+    "project_id": "nudge-da59a",
+    "storage_bucket": "nudge-da59a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184960963498:android:77d87e1b0f70467e3011d3",
+        "android_client_info": {
+          "package_name": "com.example.nudge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "184960963498-pkmgtgrg09ldo8saahe75gg6duc0r485.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nudge",
+            "certificate_hash": "0bf7afa3c85cf51d9a83677f878fe5794dca3b73"
+          }
+        },
+        {
+          "client_id": "184960963498-tjanm6dshbnmvea3je2mmh8b1umdeg8r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4UU1LXO4iHY3_7MM45dx7x2LVSO-BfME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "184960963498-tjanm6dshbnmvea3je2mmh8b1umdeg8r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "184960963498-v9gmm40ji32ahdenajr966neokp4elpl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nudge"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184960963498:android:dced46d73c1261ad3011d3",
+        "android_client_info": {
+          "package_name": "com.yourname.nudge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "184960963498-99fauualpvu2m8a31keb5pm46d1ovkgn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yourname.nudge",
+            "certificate_hash": "0bf7afa3c85cf51d9a83677f878fe5794dca3b73"
+          }
+        },
+        {
+          "client_id": "184960963498-tjanm6dshbnmvea3je2mmh8b1umdeg8r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4UU1LXO4iHY3_7MM45dx7x2LVSO-BfME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "184960963498-tjanm6dshbnmvea3je2mmh8b1umdeg8r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "184960963498-v9gmm40ji32ahdenajr966neokp4elpl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nudge"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
